@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-03",
+  "purpose": "Public-safe editorial project index; detailed profiles and media are added after review. Demo URLs are published destinations, not independently tested availability claims.",
+  "projects": [
+    {
+      "id": "deutschmeister",
+      "name": "DeutschMeister",
+      "category": "Applications",
+      "status": "live",
+      "summary": "A local-first German learning platform combining vocabulary practice, adaptive grammar exercises and an AI tutor.",
+      "demo": "https://deutschmeister.gaborscreation.space/"
+    },
+    {
+      "id": "solar-system-explorer",
+      "name": "Solar System Explorer",
+      "category": "Applications",
+      "status": "live",
+      "summary": "An interactive 3D solar system experience with free exploration, cinematic travel, educational content and narrated guided tours.",
+      "demo": "https://solar-system-explorer-gabor.gabortardos.chatgpt.site/"
+    },
+    {
+      "id": "last-orbit",
+      "name": "Last Orbit",
+      "category": "Games",
+      "status": "pre-release",
+      "summary": "An original space-themed competitive card game with rival civilizations, escalating crises and a dedicated visual universe.",
+      "demo": "https://last-orbit.gabortardos.chatgpt.site/",
+      "demoType": "marketing website, not a released game"
+    },
+    {
+      "id": "the-roast-desk",
+      "name": "The Roast Desk",
+      "category": "Automations",
+      "status": "live",
+      "summary": "A Telegram comedy bot that uses AI and persistent conversational context to generate playful roasts.",
+      "demo": "https://t.me/GRoasting2bot"
+    },
+    {
+      "id": "ev-support-automation",
+      "name": "EV Support Automation",
+      "category": "Automations",
+      "status": "working prototype",
+      "summary": "An independent AI-assisted email support workflow inspired by real customer-service experience in EV charging. It combines intent recognition, a structured knowledge base, responses and escalation logic."
+    },
+    {
+      "id": "dresspilot",
+      "name": "DressPilot",
+      "category": "Automations",
+      "status": "pre-release experiment, paused",
+      "summary": "A context-aware wardrobe assistant exploring weather, calendar information, personal preferences and AI-generated clothing suggestions. Recommendation quality and individualized authentication remain unfinished."
+    },
+    {
+      "id": "project-autonomous",
+      "name": "Project Autonomous",
+      "category": "Agent systems",
+      "status": "in development",
+      "summary": "An exploration of autonomous AI project discovery, planning, development, verification and controlled publication."
+    },
+    {
+      "id": "autonomous-studio",
+      "name": "Autonomous Studio",
+      "category": "Agent systems",
+      "status": "in development",
+      "summary": "A separate implementation experiment in AI-assisted idea discovery, evaluation, planning and sandboxed software building."
+    },
+    {
+      "id": "agentgenesis",
+      "name": "AgentGenesis",
+      "category": "Agent systems",
+      "status": "design and planning",
+      "summary": "A model-agnostic architecture concept for dynamically creating AI agents, assembling teams and coordinating verified missions. Runtime capabilities are not yet established."
+    },
+    {
+      "id": "ai-nexus",
+      "name": "AI Nexus",
+      "category": "Agent systems",
+      "status": "operational framework",
+      "summary": "A shared knowledge and coordination framework that helps AI collaborators preserve working agreements, decisions and project continuity across sessions."
+    },
+    {
+      "id": "gabors-creations",
+      "name": "Gábor's Creations",
+      "category": "Interactive experiences",
+      "status": "live, in development",
+      "summary": "A personal portfolio presented as an interactive solar system, with planets representing creative categories and moons representing individual projects.",
+      "demo": "https://gabortardos.github.io/"
+    }
+  ]
+}
