@@ -1,0 +1,12 @@
+# Showcase updates
+
+## 2026-12-15
+
+- Refreshed all 11 project catalogue entries and added individual project stories.
+- Updated DeutschMeister, Last Orbit, DressPilot and AgentGenesis status based on project records.
+- Preserved the distinction between pre-release candidates, working prototypes, live applications and planned capabilities.
+- Added copyright guidance and a dated editorial catalogue. Creative media review remains separate.
+
+## 2026-12-03
+
+- Established the public landing page and initial structured project catalogue.

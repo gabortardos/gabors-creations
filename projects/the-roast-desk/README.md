@@ -1,0 +1,31 @@
+# The Roast Desk
+
+**Status:** live · editorial checkpoint 15 December 2026
+
+A live Telegram comedy bot combining AI-generated roasts, conversational context and automation.
+
+## Why I started
+
+This began as a tiny joke generator. When people asked for another joke without repeating the subject, it became a much more interesting exercise in conversational AI.
+
+## What the project does
+
+The bot interprets requests, produces and edits jokes, remembers conversational context and tracks usage. It also distinguishes supported requests from ordinary messages.
+
+## Development journey and current status
+
+The owner confirms a real live application. Recent development focused on response reliability and handling empty model output. Optional voice comedy and audio reuse are ideas under development, not released features.
+
+## Technologies and approach
+
+Telegram, Make.com, AI generation, persistent workflow state.
+
+## What's next
+
+Improve reliability, comedic variety and evaluate optional high-quality voice delivery.
+
+## Explore
+
+[Open the published project destination](https://t.me/GRoasting2bot)
+
+[Back to all creations](../../README.md)

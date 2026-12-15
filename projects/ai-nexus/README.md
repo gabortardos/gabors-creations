@@ -1,0 +1,27 @@
+# AI Nexus
+
+**Status:** operational framework · editorial checkpoint 15 December 2026
+
+A shared knowledge and governance framework for preserving decisions, preferences and coordination across AI agents.
+
+## Why I started
+
+When multiple AI assistants work on one ecosystem, they need a common record of decisions rather than relying on one conversation's memory.
+
+## What the project does
+
+Nexus maintains reusable working principles, handover templates, a structured rule registry and a shared agent mailbox. It helps active agents align their work and preserve project continuity.
+
+## Development journey and current status
+
+The framework is in use as a repository-based knowledge and coordination system. It does not automatically wake agents, enforce rules across providers or guarantee unattended execution.
+
+## Technologies and approach
+
+Structured documentation, knowledge governance and cross-agent coordination.
+
+## What's next
+
+Improve consistency and interoperability while keeping human approval and evidence central.
+
+[Back to all creations](../../README.md)

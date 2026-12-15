@@ -1,0 +1,31 @@
+# Solar System Explorer
+
+**Status:** live · editorial checkpoint 15 December 2026
+
+A 3D solar system adventure with manual flight, cinematic travel, educational content and six narrated guided tours.
+
+## Why I started
+
+I wanted to explore the solar system rather than just read about it. Turning astronomy into a navigable experience made learning and experimentation part of the same journey.
+
+## What the project does
+
+Fly manually or travel to destinations, compare distances, inspect astronomy facts, adjust simulation time and explore different scale modes. Six guided routes contain 33 stops; standalone and tour narration add an educational layer.
+
+## Development journey and current status
+
+The Step 20 closeout added Guided Tours 2.0 and World Stories. The deployed experience and repository mirror have separate verification histories; scientific-scale rendering remains a known limitation.
+
+## Technologies and approach
+
+Three.js, React, TypeScript, browser-based 3D visualization and narration.
+
+## What's next
+
+Improve the experience as an educational visualization, with scientific and schematic elements clearly distinguished.
+
+## Explore
+
+[Open the published project destination](https://solar-system-explorer-gabor.gabortardos.chatgpt.site/)
+
+[Back to all creations](../../README.md)
