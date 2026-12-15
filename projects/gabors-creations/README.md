@@ -1,5 +1,7 @@
 # Gábor's Creations
 
+![Gábor's Creations editorial project cover](../../assets/covers/gabors-creations.svg)
+
 **Status:** live, in development · editorial checkpoint 15 December 2026
 
 A cinematic personal portfolio where a solar system is the navigation interface for creative projects.
@@ -19,6 +21,20 @@ The live homepage and cinematic introduction are established in the development 
 ## Technologies and approach
 
 React, TypeScript, Three.js, web animation and static publishing.
+
+## What this project demonstrates
+
+**Creative direction & web product design.** Turn a portfolio into a distinctive 3D navigation experience while keeping content readable and accessible.
+
+**Evidence:** Existing interactive solar-system homepage and cinematic introduction; project stories and creative galleries continue to evolve.
+
+**Key lesson:** Visual ambition is useful when it improves the experience, not when it obscures the work being presented.
+
+## Published portfolio preview
+
+![Existing public portfolio preview graphic](../../assets/media/portfolio-preview.png)
+
+*The website's published preview graphic, not an independently captured live screenshot.*
 
 ## What's next
 

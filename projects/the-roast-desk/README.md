@@ -1,5 +1,7 @@
 # The Roast Desk
 
+![The Roast Desk editorial project cover](../../assets/covers/the-roast-desk.svg)
+
 **Status:** live · editorial checkpoint 15 December 2026
 
 A live Telegram comedy bot combining AI-generated roasts, conversational context and automation.
@@ -19,6 +21,14 @@ The owner confirms a real live application. Recent development focused on respon
 ## Technologies and approach
 
 Telegram, Make.com, AI generation, persistent workflow state.
+
+## What this project demonstrates
+
+**Conversational AI & operational reliability.** Move from a single prompt to an actual user-facing service with intent recognition, follow-up context, output review and workflow resilience.
+
+**Evidence:** Owner-confirmed live Telegram bot; normal joke, follow-up and help flows documented. Optional voice is not shipped.
+
+**Key lesson:** Conversational memory and graceful handling of bad or empty outputs matter just as much as model creativity.
 
 ## What's next
 

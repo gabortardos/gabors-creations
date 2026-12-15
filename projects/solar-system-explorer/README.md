@@ -1,5 +1,7 @@
 # Solar System Explorer
 
+![Solar System Explorer editorial project cover](../../assets/covers/solar-system-explorer.svg)
+
 **Status:** live · editorial checkpoint 15 December 2026
 
 A 3D solar system adventure with manual flight, cinematic travel, educational content and six narrated guided tours.
@@ -19,6 +21,14 @@ The Step 20 closeout added Guided Tours 2.0 and World Stories. The deployed expe
 ## Technologies and approach
 
 Three.js, React, TypeScript, browser-based 3D visualization and narration.
+
+## What this project demonstrates
+
+**Interactive UX & educational technology.** Translate an abstract scientific subject into spatial navigation, guided experiences and readable educational content.
+
+**Evidence:** Six curated routes, 33 guided stops and standalone plus tour narration documented in the Step 20 closeout.
+
+**Key lesson:** Balancing cinematic movement, manual control, mobile usability and accurate scientific framing is a product challenge as much as a 3D challenge.
 
 ## What's next
 

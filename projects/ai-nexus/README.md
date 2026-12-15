@@ -1,5 +1,7 @@
 # AI Nexus
 
+![AI Nexus editorial project cover](../../assets/covers/ai-nexus.svg)
+
 **Status:** operational framework · editorial checkpoint 15 December 2026
 
 A shared knowledge and governance framework for preserving decisions, preferences and coordination across AI agents.
@@ -19,6 +21,14 @@ The framework is in use as a repository-based knowledge and coordination system.
 ## Technologies and approach
 
 Structured documentation, knowledge governance and cross-agent coordination.
+
+## What this project demonstrates
+
+**Knowledge management & cross-agent governance.** Create a persistent model-neutral framework for decisions, project state, shared instructions and handovers.
+
+**Evidence:** Operational repository-based knowledge framework used by project agents; not an unattended execution platform.
+
+**Key lesson:** A shared source of truth helps different assistants work coherently without pretending they have perfect memory or automatic compliance.
 
 ## What's next
 

@@ -1,5 +1,7 @@
 # Last Orbit
 
+![Last Orbit editorial project cover](../../assets/covers/last-orbit.svg)
+
 **Status:** pre-release · editorial checkpoint 15 December 2026
 
 A competitive space-themed card game for 2–5 captains, developed from a rules prototype into a visual browser game with local and online play under testing.
@@ -19,6 +21,24 @@ Premium Classic V1 has reached release-candidate testing. Local and online gamep
 ## Technologies and approach
 
 Browser game, deterministic game logic, TypeScript, multiplayer and original visual design.
+
+## What this project demonstrates
+
+**Product development & creative direction.** Coordinate original rules, visual identity, user experience, automated checks, balance work and release decisions across a complex game project.
+
+**Evidence:** Playable local and online development candidates, original faction artwork, marketing preview and a separate release-acceptance process. V1 is not publicly released.
+
+**Key lesson:** A release candidate and a launch are different things. Marketing, visuals and game behavior must agree before release.
+
+## Published artwork
+
+![Last Orbit solar environment, approved marketing artwork](../../assets/media/last-orbit-solar.webp)
+
+*Public pre-release artwork; not a gameplay screenshot.*
+
+<img src="../../assets/media/last-orbit-mercury.webp" alt="Approved Mercury faction captain illustration" width="300"/>
+
+*One example from the approved public visual collection. See [the marketing preview](https://last-orbit.gabortardos.chatgpt.site/) for the broader creative direction.*
 
 ## What's next
 

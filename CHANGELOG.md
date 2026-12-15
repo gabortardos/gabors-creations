@@ -1,6 +1,13 @@
 # Showcase updates
 
-## 2026-12-15
+## 2026-12-15 · Recruiter-facing exhibition
+
+- Introduced a unified editorial visual identity: custom hero and eleven individual project covers.
+- Reorganized the landing page around selected work, documented achievements, professional strengths and the full project atlas.
+- Added a recruiter and collaborator guide, project-specific capability and evidence sections, and four previously published or approved visual assets.
+- Clearly labelled editorial artwork and existing promotional material; no fabricated screenshots or private application source.
+
+## 2026-12-15 · Project catalogue
 
 - Refreshed all 11 project catalogue entries and added individual project stories.
 - Updated DeutschMeister, Last Orbit, DressPilot and AgentGenesis status based on project records.

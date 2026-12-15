@@ -1,5 +1,7 @@
 # Autonomous Studio
 
+![Autonomous Studio editorial project cover](../../assets/covers/autonomous-studio.svg)
+
 **Status:** in development · editorial checkpoint 15 December 2026
 
 A separate AI studio experiment in discovering ideas, evaluating them, writing plans and building software in a sandbox.
@@ -19,6 +21,14 @@ The Builder V1 and Verifier V1 are implemented, with typecheck and dry-run evide
 ## Technologies and approach
 
 TypeScript, model-agnostic AI routing, sandboxed execution and verification.
+
+## What this project demonstrates
+
+**AI-assisted development & sandboxing.** Separate ideation, evaluation, approval, planning, building and verification in a software creation workflow.
+
+**Evidence:** Live idea/planning rounds; Builder V1 and Verifier V1 implementation, dry-run and typecheck reported. Real end-to-end publishing remains unaccepted.
+
+**Key lesson:** Untrusted generated software belongs in an isolated execution environment, and verification must precede publication.
 
 ## What's next
 

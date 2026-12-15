@@ -1,5 +1,7 @@
 # Project Autonomous
 
+![Project Autonomous editorial project cover](../../assets/covers/project-autonomous.svg)
+
 **Status:** in development · editorial checkpoint 15 December 2026
 
 An experiment in autonomous idea discovery, development, verification and controlled publication.
@@ -19,6 +21,14 @@ The documented Phase 3A foundation is in place; the next cloud coding integratio
 ## Technologies and approach
 
 AI orchestration, workflow coordination, artifact verification.
+
+## What this project demonstrates
+
+**Workflow architecture & verification.** Design a controlled pipeline that turns ideas into independently checked artifacts, with explicit boundaries on autonomy.
+
+**Evidence:** Local coordination and artifact-checking foundation documented; cloud coding integration remains blocked.
+
+**Key lesson:** Autonomy must be measured by reliable outcomes and recoverable failures, not the number of agents or stages.
 
 ## What's next
 

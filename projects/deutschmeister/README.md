@@ -1,5 +1,7 @@
 # DeutschMeister
 
+![DeutschMeister editorial project cover](../../assets/covers/deutschmeister.svg)
+
 **Status:** live · editorial checkpoint 15 December 2026
 
 A local-first A1–C2 German learning platform with spaced repetition, grammar lessons, adaptive review and an AI tutor.
@@ -19,6 +21,14 @@ The project grew from a personal learning tool into a maintained web application
 ## Technologies and approach
 
 React, TypeScript, local browser storage, PWA and AI integration.
+
+## What this project demonstrates
+
+**Product thinking & learning design.** Turn a real learner's problem into a maintained product with structured curriculum, adaptive practice and multiple AI-assisted learning modes.
+
+**Evidence:** V2.92.0 source checkpoint: 6,979 vocabulary entries · 80 grammar topics · 83 lessons · 1,117 passing tests reported by the project.
+
+**Key lesson:** A substantial content system needs repeatable validation as much as a polished interface. Local-first storage and account separation are design priorities, not claims of absolute privacy.
 
 ## What's next
 

@@ -1,5 +1,7 @@
 # AgentGenesis
 
+![AgentGenesis editorial project cover](../../assets/covers/agentgenesis.svg)
+
 **Status:** experimental implementation, in development · editorial checkpoint 15 December 2026
 
 A model-agnostic AI orchestration project investigating dynamic agent teams, delegated missions and independently verified results.
@@ -19,6 +21,14 @@ Several delivery-first cooperation gates have passed in documented live experime
 ## Technologies and approach
 
 Python, model-agnostic orchestration, local runtime, structured evaluation and controlled AI collaboration.
+
+## What this project demonstrates
+
+**Multi-agent systems & evaluation.** Investigate model-agnostic orchestration, bounded delegation, mission state, controlled resources and independent acceptance.
+
+**Evidence:** Offline runtime milestones and selected bounded live cooperation tests documented; general autonomous development and V1 acceptance remain open.
+
+**Key lesson:** Successful fixture tests are not proof of reliable live AI delivery. Independent evidence and repeatable acceptance gates are essential.
 
 ## What's next
 
