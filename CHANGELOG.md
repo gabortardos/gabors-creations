@@ -1,5 +1,13 @@
 # Showcase updates
 
+## 2026-12-25 · Business transformation and future product visions
+
+- Expanded DressPilot into a proposed multi-user personal assistant, The Roast Desk into a planned multimedia satire operation, and EV Support Automation into a transferable business transformation case with an explicitly hypothetical capacity example.
+- Added Solar System Explorer and DressPilot to the featured gallery; introduced a direct Explorer demo link.
+- Added an industry-independent autonomous sales and market-development concept, explicitly planned.
+- Reframed the professional profile around business discovery, process redesign, applied AI, commercial opportunity and transformation leadership; clarified the role of qualified production engineering and compliance specialists.
+- Expanded international business experience, including BMBY and real estate / short-term rentals. No new runtime or commercial outcomes claimed.
+
 ## 2026-12-25 · Technical portfolio expansion
 
 - Added engineering overview, business applications, implementation boundaries and future hybrid architectures for all eleven project stories.
