@@ -49,3 +49,9 @@ Complete V1 acceptance before public play; explore additional content only after
 [Marketing preview](https://last-orbit.gabortardos.chatgpt.site/)
 
 [Back to all creations](../../README.md)
+
+## Engineering update — 25 December 2026
+
+V1 release candidate: TypeScript deterministic rules, React/Vite/Three.js, Colyseus WebSockets, server-owned timers, private seat views and coded opponents. Reported candidate evidence: 298 tests, 16,500 simulated matches and 2,560 faction-matrix matches. Release gates remain open. Future instant game generator combines structured LLM creativity with deterministic validation; not implemented.
+
+[Read the full technical portfolio, including business relevance and future architecture](../../ENGINEERING.md).
