@@ -35,3 +35,9 @@ Structured documentation, knowledge governance and cross-agent coordination.
 Improve consistency and interoperability while keeping human approval and evidence central.
 
 [Back to all creations](../../README.md)
+
+## Engineering update — 25 December 2026
+
+Repository-based structured governance, agent handoffs, shared decisions and versioned knowledge. Authenticated repository tooling supports development, not automatic enforcement or unattended execution.
+
+[Read the full technical portfolio, including business relevance and future architecture](../../ENGINEERING.md).
