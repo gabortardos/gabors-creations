@@ -39,3 +39,9 @@ Improve the experience as an educational visualization, with scientific and sche
 [Open the published project destination](https://solar-system-explorer-gabor.gabortardos.chatgpt.site/)
 
 [Back to all creations](../../README.md)
+
+## Engineering update — 25 December 2026
+
+Three.js resource/LOD budgets, camera state, persisted tour progress and shared narration channel; six routes and 33 stops documented. Scientific-scale rendering remains open; mirror CI repair not claimed.
+
+[Read the full technical portfolio, including business relevance and future architecture](../../ENGINEERING.md).
