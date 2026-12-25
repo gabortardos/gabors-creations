@@ -28,13 +28,13 @@ The descriptions below are public-safe summaries of project records, not indepen
 
 **Why it matters:** A subjective creative output can still require typed contracts, deterministic routing, data consistency, failure isolation and operational observability. The same pattern transfers to customer-facing communications and moderated editorial workflows.
 
-**Proposed V2:** Retain visual orchestration for connectors while moving reusable decision and evaluation components into typed Python or TypeScript services. Add bounded retries/idempotency, critic-based quality assessment, source-backed research, optional MCP-compatible tools, publishing-channel OAuth, and opt-in voice with cached audio reuse. No runtime MCP or custom backend is claimed as implemented.
+**Proposed V2:** Retain visual orchestration for connectors while moving reusable decision and evaluation components into typed Python or TypeScript services. Add bounded retries/idempotency, critic-based quality assessment, source-backed research, optional MCP-compatible tools, publishing-channel OAuth, and opt-in voice with cached audio reuse. No runtime MCP or custom backend is claimed as implemented. The full remaining roadmap covers quality evaluation, personalization, multiple formats, current news and trend collection, a traceable TopicBank, editorial planning, authorized publishing, visual satire/memes, humorous image generation, optional voice and a later product/access layer. See [the detailed roadmap](projects/the-roast-desk/README.md#roadmap--from-a-roast-bot-to-an-autonomous-multimedia-satire-desk).
 
 ## EV Support Automation — from a reply to an auditable workflow
 
 **Implemented/tested:** Gmail intake, Make AI Agent, structured scenario-based knowledge retrieval, typed response fields and Boolean escalation decisions, Make routing and Google Sheets ticket reporting. A successful informational email reply and log are documented. Escalation is configured but broader verification remains necessary. The historical 102-scenario KB is separate from the December candidate of 109 topic records / 56 draft retrieval documents, which is not yet a deployed or fully verified knowledge release. Individual development runs observed 77.28 versus fewer than five Make credits after configuration changes; these are not comparable production averages or guaranteed savings.
 
-**Why it matters:** Probabilistic language generation needs deterministic action boundaries, source-grounding and traceable human escalation. This is an independent prototype, not an official employer system or endorsement.
+**Why it matters:** Probabilistic language generation needs deterministic action boundaries, source-grounding and traceable human escalation. The idea came from my previous frontline CX work at EVA Global on the IONITY project. It is an independent prototype, not an official employer system or endorsement. The opportunity extends to service organizations across industries: integrate grounded assistance into existing workflows, reduce repetitive handling, protect human escalation, measure total cost and quality, and realize verified capacity or savings for service improvement, innovation or profitability. See [the organizational business case](projects/ev-support-automation/README.md#organizational-value--much-more-than-an-email-bot); no measured commercial savings are claimed.
 
 **Proposed V2:** OpenAI Responses API, semantic retrieval/vector stores or equivalent, typed Python/FastAPI or TypeScript/Fastify service (not selected), scoped OAuth, signed webhooks, idempotent case identity, stateful conversations, Telegram/voice adapters and permission-limited MCP tools. Make can remain the integration layer. The custom API engine and runtime MCP are not built in V1.
 
@@ -44,7 +44,7 @@ The descriptions below are public-safe summaries of project records, not indepen
 
 **Why it matters:** Temporal and geographical reconciliation, data freshness, ambiguity handling and fan-out/fan-in are real integration challenges. Similar patterns are relevant to field-service planning, travel coordination and personalized decision support.
 
-**Proposed V2:** Individually coded temporal/geographical validation, provider adapters, normalized weather aggregation, cache/freshness policies and typed request contracts, with automated tests and per-user authorization. Potential API or MCP exposure would be explicitly permission-scoped. Models interpret semantics and synthesize responses; deterministic code owns validated inputs and decisions. No production multi-tenant service or runtime MCP is claimed.
+**Proposed V2:** Individually coded temporal/geographical validation, provider adapters, normalized weather aggregation, cache/freshness policies and typed request contracts, with automated tests and per-user authorization. Potential API or MCP exposure would be explicitly permission-scoped. Models interpret semantics and synthesize responses; deterministic code owns validated inputs and decisions. No production multi-tenant service or runtime MCP is claimed. The broader V2 product vision is individual Google sign-in and scoped consent, a complete personal wardrobe inventory, on-demand requests, opt-in calendar/geolocation/weather-triggered alerts, trip preparation and wider lifestyle assistance. See [the V2 vision](projects/dresspilot/README.md#v2-vision--from-wardrobe-assistant-to-personal-lifestyle-intelligence).
 
 ## Last Orbit — deterministic software beneath a creative game
 
@@ -75,6 +75,12 @@ The descriptions below are public-safe summaries of project records, not indepen
 - **Project Autonomous:** Python local coordinator, durable task/checkpoint records, evidence-based discovery from public APIs, artifact checks and revision handoffs. Cloud coding integration remains blocked; full autonomy is not demonstrated.
 - **AI Nexus:** Repository-based knowledge governance, structured rule registry, decision history and shared agent mailbox. Agents consult it during active sessions; it does not enforce rules or automatically wake agents. Authenticated repository access is development tooling.
 - **Gábor's Creations:** React/TypeScript/Three.js interactive portfolio, cinematic navigation, static publishing and structured public project catalogue. Website content integration remains subject to joint review and owner approval.
+
+## Commercial intelligence and business transformation
+
+[Autonomous Sales & Market Development](visions/autonomous-sales.md) is a new planned concept connecting market segmentation, competitive analysis, offer development, prospect databases, acquisition strategy, authorized communication, appointments and standard sales completion. The proposed hybrid system would combine AI agents, typed workflows, CRM integrations, permission-scoped API/MCP adapters, persistent state and professional approval controls. It is not built or deployed.
+
+Across these projects my role is business discovery, systems design, AI-assisted prototyping and transformation leadership, not professional software engineering. The production path requires qualified IT, engineering, security, legal/compliance and domain specialists. Business outcomes require measured baselines and verified net results.
 
 ## A recurring architectural vision
 
