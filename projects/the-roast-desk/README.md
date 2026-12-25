@@ -39,3 +39,9 @@ Improve reliability, comedic variety and evaluate optional high-quality voice de
 [Open the published project destination](https://t.me/GRoasting2bot)
 
 [Back to all creations](../../README.md)
+
+## Engineering update — 25 December 2026
+
+Live Telegram application with three-stage OpenAI intent/writer/editor orchestration, JSON Schema, Make routers, persistent user memory, joke logs and token telemetry. Negative-path fallback acceptance remains open. Proposed hybrid Python/TypeScript services, OAuth, MCP and cached audio are future work.
+
+[Read the full technical portfolio, including business relevance and future architecture](../../ENGINEERING.md).
