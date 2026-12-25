@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-25",
   "purpose": "Public-safe editorial project catalogue. Status reflects reviewed project records; demo URLs are published destinations, not independently tested availability claims.",
   "projects": [
     {
@@ -10,7 +10,16 @@
       "status": "live",
       "summary": "A local-first A1–C2 German learning platform with spaced repetition, grammar lessons, adaptive review and an AI tutor.",
       "demo": "https://deutschmeister.gaborscreation.space/",
-      "profile": "projects/deutschmeister/README.md"
+      "profile": "projects/deutschmeister/README.md",
+      "documentedTechnologies": [
+        "React",
+        "TypeScript",
+        "IndexedDB",
+        "Dexie",
+        "Supabase",
+        "AI tutoring"
+      ],
+      "engineeringGuide": "ENGINEERING.md"
     },
     {
       "id": "solar-system-explorer",
@@ -19,7 +28,14 @@
       "status": "live",
       "summary": "A 3D solar system adventure with manual flight, cinematic travel, educational content and six narrated guided tours.",
       "demo": "https://solar-system-explorer-gabor.gabortardos.chatgpt.site/",
-      "profile": "projects/solar-system-explorer/README.md"
+      "profile": "projects/solar-system-explorer/README.md",
+      "documentedTechnologies": [
+        "Three.js",
+        "LOD",
+        "local progress",
+        "narration"
+      ],
+      "engineeringGuide": "ENGINEERING.md"
     },
     {
       "id": "last-orbit",
@@ -29,7 +45,14 @@
       "summary": "A competitive space-themed card game for 2–5 captains, developed from a rules prototype into a visual browser game with local and online play under testing.",
       "demo": "https://last-orbit.gabortardos.chatgpt.site/",
       "demoType": "marketing website, not a released game",
-      "profile": "projects/last-orbit/README.md"
+      "profile": "projects/last-orbit/README.md",
+      "documentedTechnologies": [
+        "TypeScript",
+        "Colyseus",
+        "WebSocket",
+        "deterministic simulation"
+      ],
+      "engineeringGuide": "ENGINEERING.md"
     },
     {
       "id": "the-roast-desk",
@@ -38,7 +61,15 @@
       "status": "live",
       "summary": "A live Telegram comedy bot combining AI-generated roasts, conversational context and automation.",
       "demo": "https://t.me/GRoasting2bot",
-      "profile": "projects/the-roast-desk/README.md"
+      "profile": "projects/the-roast-desk/README.md",
+      "documentedTechnologies": [
+        "Make.com",
+        "Telegram Bot API",
+        "OpenAI API",
+        "JSON Schema",
+        "Data Stores"
+      ],
+      "engineeringGuide": "ENGINEERING.md"
     },
     {
       "id": "ev-support-automation",
@@ -46,15 +77,31 @@
       "category": "Automations",
       "status": "working prototype",
       "summary": "An independent AI-assisted email support workflow using structured knowledge, response generation and escalation.",
-      "profile": "projects/ev-support-automation/README.md"
+      "profile": "projects/ev-support-automation/README.md",
+      "documentedTechnologies": [
+        "Make.com",
+        "Gmail",
+        "AI Agent",
+        "knowledge retrieval",
+        "Google Sheets"
+      ],
+      "engineeringGuide": "ENGINEERING.md"
     },
     {
       "id": "dresspilot",
       "name": "DressPilot",
       "category": "Automations",
-      "status": "pre-release experiment, in development",
+      "status": "personal V1 integration stabilization",
       "summary": "A wardrobe companion experiment combining weather, calendar context, user profiles and AI-generated clothing suggestions.",
-      "profile": "projects/dresspilot/README.md"
+      "profile": "projects/dresspilot/README.md",
+      "documentedTechnologies": [
+        "Make.com",
+        "Open-Meteo",
+        "Google Calendar",
+        "Telegram",
+        "structured LLM outputs"
+      ],
+      "engineeringGuide": "ENGINEERING.md"
     },
     {
       "id": "project-autonomous",
@@ -62,7 +109,13 @@
       "category": "Agent systems",
       "status": "in development",
       "summary": "An experiment in autonomous idea discovery, development, verification and controlled publication.",
-      "profile": "projects/project-autonomous/README.md"
+      "profile": "projects/project-autonomous/README.md",
+      "documentedTechnologies": [
+        "Python",
+        "durable task queue",
+        "artifact checks"
+      ],
+      "engineeringGuide": "ENGINEERING.md"
     },
     {
       "id": "autonomous-studio",
@@ -70,15 +123,28 @@
       "category": "Agent systems",
       "status": "in development",
       "summary": "A separate AI studio experiment in discovering ideas, evaluating them, writing plans and building software in a sandbox.",
-      "profile": "projects/autonomous-studio/README.md"
+      "profile": "projects/autonomous-studio/README.md",
+      "documentedTechnologies": [
+        "TypeScript",
+        "provider routing",
+        "sandboxed builder/verifier"
+      ],
+      "engineeringGuide": "ENGINEERING.md"
     },
     {
       "id": "agentgenesis",
       "name": "AgentGenesis",
       "category": "Agent systems",
-      "status": "experimental implementation, in development",
+      "status": "in development; 8/10 V1 milestone gates accepted",
       "summary": "A model-agnostic AI orchestration project investigating dynamic agent teams, delegated missions and independently verified results.",
-      "profile": "projects/agentgenesis/README.md"
+      "profile": "projects/agentgenesis/README.md",
+      "documentedTechnologies": [
+        "Python",
+        "provider abstraction",
+        "durable state",
+        "bounded delegation"
+      ],
+      "engineeringGuide": "ENGINEERING.md"
     },
     {
       "id": "ai-nexus",
@@ -86,7 +152,13 @@
       "category": "Agent systems",
       "status": "operational framework",
       "summary": "A shared knowledge and governance framework for preserving decisions, preferences and coordination across AI agents.",
-      "profile": "projects/ai-nexus/README.md"
+      "profile": "projects/ai-nexus/README.md",
+      "documentedTechnologies": [
+        "structured knowledge",
+        "GitHub",
+        "agent coordination"
+      ],
+      "engineeringGuide": "ENGINEERING.md"
     },
     {
       "id": "gabors-creations",
@@ -95,7 +167,20 @@
       "status": "live, in development",
       "summary": "A cinematic personal portfolio where a solar system is the navigation interface for creative projects.",
       "demo": "https://gabortardos.github.io/",
-      "profile": "projects/gabors-creations/README.md"
+      "profile": "projects/gabors-creations/README.md",
+      "documentedTechnologies": [
+        "React",
+        "TypeScript",
+        "Three.js",
+        "static publishing"
+      ],
+      "engineeringGuide": "ENGINEERING.md"
     }
-  ]
+  ],
+  "engineeringGuide": "ENGINEERING.md",
+  "portfolioWebsite": "https://gabortardos.github.io/",
+  "artGallery": {
+    "url": "https://github.com/gabortardos/AI-Art",
+    "status": "initial applied-art collection; independent archive pending"
+  }
 }
