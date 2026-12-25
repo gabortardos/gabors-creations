@@ -21,13 +21,17 @@ Business professional with 15+ years of international experience across business
 
 ## Selected evidence
 
-- DeutschMeister: V2.92.0 source checkpoint, 6,979 vocabulary entries, 80 grammar topics, 83 authored lessons; 1,117 tests reported passing at that checkpoint.
+- DeutschMeister: V2.95.0 source checkpoint; conversation phrase mining feeds spaced repetition; 1,164 tests in 62 files reported at that checkpoint.
 - Solar System Explorer: six curated tours with 33 stops; narrated and manual exploration modes documented.
 - EV Support Automation: independent working email request/reply prototype with 102 documented knowledge scenarios.
 - Last Orbit: visual game development candidate with local and online gameplay tested in development; owner launch approval is separate.
-- AgentGenesis: documented offline runtime and bounded live cooperation experiments; general autonomous development and V1 are not accepted.
+- AgentGenesis: eight of ten V1 milestone gates accepted within documented scopes; full V1 and general autonomous planning remain open.
 
 These are documented project checkpoints, not independent benchmarks, customer adoption statistics or quantified commercial outcomes. Working prototypes and released applications are deliberately distinguished.
+
+## Technical interview starting points
+
+[Engineering behind the experiences](ENGINEERING.md) explains multi-stage model pipelines, JSON contracts, REST/API integrations, authenticated service connections, persistent data stores, server-side validation, real-time networking, and proposed hybrid-coded V2 designs. It separates runtime functionality from development tooling and future MCP integration, and connects each project to practical business applications.
 
 ## Areas of interest
 
