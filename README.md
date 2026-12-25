@@ -111,7 +111,7 @@ Every project has a dedicated page with its motivation, capabilities, developmen
 | **[Last Orbit](projects/last-orbit/README.md)** | V1 pre-release | Game design, visual identity, multiplayer development |
 | **[The Roast Desk](projects/the-roast-desk/README.md)** | Live Telegram app | Conversational AI, workflow reliability |
 | **[EV Support Automation](projects/ev-support-automation/README.md)** | Working prototype | Customer experience, knowledge and automation |
-| **[DressPilot](projects/dresspilot/README.md)** | Pre-release experiment | Context engineering, no-code orchestration |
+| **[DressPilot](projects/dresspilot/README.md)** | Personal V1 · stabilization | Context engineering, no-code orchestration |
 | **[AgentGenesis](projects/agentgenesis/README.md)** | Experimental implementation | Multi-agent systems and mission verification |
 | **[Autonomous Studio](projects/autonomous-studio/README.md)** | In development | AI-assisted planning, sandboxed software building |
 | **[Project Autonomous](projects/project-autonomous/README.md)** | In development | Controlled autonomous development workflows |
@@ -119,6 +119,9 @@ Every project has a dedicated page with its motivation, capabilities, developmen
 | **[Gábor's Creations](projects/gabors-creations/README.md)** | Live, evolving | Creative web, 3D portfolio experience |
 
 ## Beyond the conventional portfolio
+
+**[AI Art exhibition and gallery catalogue](https://github.com/gabortardos/AI-Art)** — initial applied-art collection and future independent visual experiments.
+
 
 [![Approved Last Orbit solar environment artwork](assets/media/last-orbit-solar.webp)](projects/last-orbit/README.md)
 
@@ -140,4 +143,4 @@ If you're interested in the business value of AI, human–AI collaboration or tu
 
 ---
 
-<sub>Editorial checkpoint: 15 December 2026. Project metrics are drawn from documented development checkpoints; they are not claims of fresh independent live testing. Demonstration links may change. This public showcase contains presentation material, not proprietary application source code. [Project catalogue](portfolio/projects.json) · [Media notes](MEDIA.md) · [Copyright](COPYRIGHT.md) · [Updates](CHANGELOG.md)</sub>
+<sub>Editorial checkpoint: 25 December 2026. Project metrics are drawn from documented development checkpoints; they are not claims of fresh independent live testing. Demonstration links may change. This public showcase contains presentation material, not proprietary application source code. [Project catalogue](portfolio/projects.json) · [Media notes](MEDIA.md) · [Copyright](COPYRIGHT.md) · [Updates](CHANGELOG.md)</sub>
