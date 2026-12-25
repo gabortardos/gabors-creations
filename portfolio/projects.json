@@ -69,7 +69,8 @@
         "JSON Schema",
         "Data Stores"
       ],
-      "engineeringGuide": "ENGINEERING.md"
+      "engineeringGuide": "ENGINEERING.md",
+      "vision": "Planned quality engine, personalization, multiple formats, scheduled or near-real-time source-grounded news scanning, TopicBank, editorial planning and authorized publishing, meme and humorous image generation, optional voice, and a scale-dependent product layer. Not released."
     },
     {
       "id": "ev-support-automation",
@@ -85,7 +86,9 @@
         "knowledge retrieval",
         "Google Sheets"
       ],
-      "engineeringGuide": "ENGINEERING.md"
+      "engineeringGuide": "ENGINEERING.md",
+      "origin": "Independent prototype inspired by previous frontline customer-service work at EVA Global on the IONITY EV-charging project; not an official employer deployment.",
+      "businessValue": "Transferable service-process redesign, grounded agent assistance, approved routine automation and human escalation; potential efficiency, capacity, service quality and cost benefits require measurement, not guaranteed savings."
     },
     {
       "id": "dresspilot",
@@ -101,7 +104,8 @@
         "Telegram",
         "structured LLM outputs"
       ],
-      "engineeringGuide": "ENGINEERING.md"
+      "engineeringGuide": "ENGINEERING.md",
+      "vision": "Proposed multi-user personal assistant: individual Google sign-in and scoped consent, digital wardrobes, on-demand requests, opt-in calendar, geolocation and weather alerts, trip preparation and wider lifestyle assistance. Not implemented."
     },
     {
       "id": "project-autonomous",
@@ -182,5 +186,26 @@
   "artGallery": {
     "url": "https://github.com/gabortardos/AI-Art",
     "status": "initial applied-art collection; independent archive pending"
+  },
+  "featuredProjectIds": [
+    "deutschmeister",
+    "ev-support-automation",
+    "agentgenesis",
+    "last-orbit",
+    "solar-system-explorer",
+    "dresspilot"
+  ],
+  "futureVisions": [
+    {
+      "id": "autonomous-sales",
+      "name": "Autonomous Sales & Market Development",
+      "status": "planned concept",
+      "profile": "visions/autonomous-sales.md",
+      "summary": "End-to-end commercial intelligence: market and competitor analysis, offer development, prospect discovery and categorization, acquisition strategy, authorized outreach and appointments, and standard sales completion within approved boundaries."
+    }
+  ],
+  "professionalPositioning": {
+    "focus": "Business discovery, operational redesign, applied AI, commercial opportunity and transformation leadership",
+    "implementationBoundary": "AI-assisted prototyping and systems design, not professional programming; production-grade delivery requires qualified engineering, IT, security, legal/compliance and domain collaboration."
   }
 }
