@@ -41,3 +41,9 @@ Make.com, conversational AI, email and structured knowledge.
 Improve recognition and responses; consider a Telegram demonstration while retaining appropriate human escalation.
 
 [Back to all creations](../../README.md)
+
+## Engineering update — 25 December 2026
+
+Working Gmail/Make AI Agent prototype with scenario retrieval, typed decisions, deterministic reply/escalation routing and Google Sheets reporting. December KB candidate: 109 topics and 56 draft retrieval documents, not yet deployed. Proposed Responses API, semantic retrieval, typed backend, scoped OAuth and MCP tools are future work.
+
+[Read the full technical portfolio, including business relevance and future architecture](../../ENGINEERING.md).
