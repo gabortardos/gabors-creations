@@ -2,7 +2,7 @@
 
 ![AgentGenesis editorial project cover](../../assets/covers/agentgenesis.svg)
 
-**Status:** experimental implementation, in development · editorial checkpoint 15 December 2026
+**Status:** in development; 8/10 V1 milestone gates accepted · editorial checkpoint 25 December 2026
 
 A model-agnostic AI orchestration project investigating dynamic agent teams, delegated missions and independently verified results.
 
