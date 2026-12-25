@@ -35,3 +35,9 @@ TypeScript, model-agnostic AI routing, sandboxed execution and verification.
 Validate a real isolated build before claiming autonomous publication.
 
 [Back to all creations](../../README.md)
+
+## Engineering update — 25 December 2026
+
+Provider/model routing, TypeScript, sandboxed builder/verifier and approval gates. Dry-run evidence exists; real end-to-end publishing acceptance remains outstanding.
+
+[Read the full technical portfolio, including business relevance and future architecture](../../ENGINEERING.md).
