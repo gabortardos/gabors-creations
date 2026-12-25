@@ -16,7 +16,7 @@ The architecture explores a manager, specialist workers, independent review, res
 
 ## Development journey and current status
 
-Several delivery-first cooperation gates have passed in documented live experiments. General autonomous development is not yet accepted, and V1 is still under development. The objective remains reliable task delivery, not merely a large number of agents.
+Eight of ten V1 milestone gates are now reported accepted in their scoped development evidence. General autonomous development is not yet accepted, and V1 is still under development. The objective remains reliable task delivery, not merely a large number of agents.
 
 ## Technologies and approach
 
@@ -35,3 +35,9 @@ Python, model-agnostic orchestration, local runtime, structured evaluation and c
 Close the original release milestones sequentially and establish repeatable end-to-end mission acceptance.
 
 [Back to all creations](../../README.md)
+
+## Engineering update — 25 December 2026
+
+Eight of ten V1 milestone gates accepted in scoped development evidence, including local workspace, agent factory, evidence teams, workflows, scoped workspaces and recurring local monitoring. Full V1 and general autonomous planning remain open. Python, provider abstraction, durable state, bounded delegation and independent evaluation.
+
+[Read the full technical portfolio, including business relevance and future architecture](../../ENGINEERING.md).
