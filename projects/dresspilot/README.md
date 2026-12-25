@@ -30,6 +30,25 @@ Make.com, Telegram, weather and calendar integrations, AI reasoning.
 
 **Key lesson:** Context freshness, identity isolation and reliable data handoffs are prerequisites to high-quality AI recommendations.
 
+## V2 vision — from wardrobe assistant to personal lifestyle intelligence
+
+**Proposed future product, not implemented in the personal V1.** The ambition is a generally available personal assistant, with clothing as its first useful domain rather than its ultimate limit.
+
+Users would sign in with their own Google account and explicitly authorize the services they want to connect. Each person would have an isolated profile, wardrobe inventory, preferences, calendar context and optional location permissions. Google sign-in establishes identity; Calendar access requires separate scoped consent, and location access must be optional and revocable. Individual OAuth tokens, consent, deletion, account lifecycle and tenant isolation require professional implementation and testing.
+
+| Proposed capability | User experience |
+|---|---|
+| Digital wardrobe | Catalogue owned clothes, shoes and accessories, with photos, categories, seasons, availability and personal preferences. Suggest outfits from things the user actually owns. |
+| On-demand assistant | Ask suddenly what to wear, what to pack, what an event requires, or how to prepare for a change of plans. Ask clarifying questions when context is ambiguous. |
+| Proactive recommendations | Opt-in morning briefings and alerts triggered by calendar changes, weather, location changes or upcoming events, with quiet hours and notification controls. |
+| Travel and packing | Interpret trip dates, destinations, itinerary and forecast; suggest packing lists and clothing combinations, considering indoor/outdoor activities and transport. |
+| Personal planning | Extend beyond fashion to preparation reminders, schedule-aware advice and travel assistance using user-approved context. |
+| Adaptive preferences | Let users correct advice, refine preferences and manage stored data; avoid treating inferred information as fact. |
+
+**Proposed engineering:** a hybrid Make.com plus individually coded Python/TypeScript service architecture, with authenticated provider adapters, separate account and consent management, a structured wardrobe catalogue, bounded background jobs, geolocation with explicit permissions, weather/calendar normalization, cache freshness and notification deduplication. Use typed logic for dates, wardrobe constraints and permissions; LLMs interpret natural-language intent and synthesize useful advice. Optional permission-scoped MCP tools could expose approved capabilities.
+
+This pattern could also support personal productivity, field work, itinerary preparation and event-aware assistance. No multi-user launch, comprehensive wardrobe database, proactive alert system or production OAuth integration is claimed today.
+
 ## What's next
 
 Refine context preparation, authentication and recommendation quality if the project progresses toward a product.
