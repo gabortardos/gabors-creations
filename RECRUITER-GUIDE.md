@@ -4,9 +4,19 @@
 
 ## Professional profile
 
-Business professional with 15+ years of international experience across business development, entrepreneurship, customer experience, real estate, tourism and operations. Currently a Customer Service Expert at PAKi Logistics in Germany, working across six European markets. Previous experience as a Prompt Evaluator at TELUS Digital AI. Independently exploring and building AI systems since 2023.
+Business professional with 15+ years of international experience across international sales and business development, experience at BMBY, entrepreneurship, international real estate investment and management (particularly short-term rentals), tourism, customer service, onboarding, SME sales, account management and international logistics. Currently a Customer Service Expert at PAKi Logistics in Germany, working across six European markets. Previous experience as a Prompt Evaluator at TELUS Digital AI. Independently exploring and building AI systems since 2023.
 
-**My value proposition:** I understand business problems from experience, and use AI, workflow design, evaluation and product thinking to turn them into practical solutions. I am an AI-assisted builder and systems-oriented business professional, not a traditional software engineer.
+**My value proposition:** Understand a company and its workflows from the inside, identify commercial opportunities and operational inefficiencies, and design better ways of working. I combine business analysis, process redesign, AI-assisted prototyping and change leadership to create testable solutions with the potential to improve efficiency, reduce avoidable costs and release capacity for growth. I am not a programmer; I lead discovery, requirements, system design, planning, coordination and business acceptance. For secure, maintainable, compliant production implementation I would partner with qualified software engineers, IT, security, legal/compliance and domain specialists.
+
+## How I approach transformation
+
+1. Understand the business: talk to the people doing the work, map the real process and identify its constraints.
+2. Identify opportunities: distinguish market gaps, service improvements, unnecessary manual effort and automation candidates.
+3. Design the future operating model: combine process changes, conventional software, AI and human decisions where each adds value.
+4. Prioritize and validate: set baselines, build bounded prototypes, define acceptance criteria and measure quality, cost, efficiency and business outcomes.
+5. Manage delivery: align stakeholders, coordinate professional implementation, control risk and support adoption. Potential savings become actual business value only when verified and realized.
+
+The portfolio spans contextual assistants, data integration, knowledge-based support, automated editorial workflows, multi-agent systems, adaptive learning and commercial intelligence. These are demonstrations of transferable design and orchestration patterns, not claims that I have deployed enterprise systems independently.
 
 ## A five-minute tour
 
@@ -17,7 +27,9 @@ Business professional with 15+ years of international experience across business
 | Agentic AI and evaluation | [AgentGenesis](projects/agentgenesis/README.md) | Experimental orchestration, offline and bounded live cooperation evidence, clear acceptance limits. |
 | AI governance and coordination | [AI Nexus](projects/ai-nexus/README.md) | Persistent knowledge, decision records and cross-agent coordination. |
 | Creative direction and product delivery | [Last Orbit](projects/last-orbit/README.md) | Original game concept, design, visual production and V1 release preparation. |
-| Customer-facing conversational AI | [The Roast Desk](projects/the-roast-desk/README.md) | Live Telegram application, conversational context and workflow resilience. |
+| Customer-facing conversational AI | [The Roast Desk](projects/the-roast-desk/README.md) | Live Telegram application, multi-stage orchestration and a roadmap for news intelligence, multimedia content and publishing. |
+| Context-aware automation | [DressPilot](projects/dresspilot/README.md) | Calendar, location and weather integration; future multi-user personal assistant and proactive planning. |
+| Commercial development | [Autonomous Sales & Market Development](visions/autonomous-sales.md) | Planned market-to-sale intelligence, opportunity development, prospect qualification and controlled sales execution. |
 
 ## Selected evidence
 
