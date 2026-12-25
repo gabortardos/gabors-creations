@@ -35,3 +35,9 @@ AI orchestration, workflow coordination, artifact verification.
 Resolve the integration dependency and demonstrate a complete, controlled build path before increasing autonomy.
 
 [Back to all creations](../../README.md)
+
+## Engineering update — 25 December 2026
+
+Python coordinator, persistent task/checkpoint state, public-source discovery, artifact checks and revision handoffs. Cloud coding integration remains blocked.
+
+[Read the full technical portfolio, including business relevance and future architecture](../../ENGINEERING.md).
