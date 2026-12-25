@@ -16,7 +16,7 @@ The prototype brings together weather, calendars, persistent profiles and Telegr
 
 ## Development journey and current status
 
-The project reached pre-release and development has resumed on selected foundations, including location matching and coordinate extraction. Recommendation quality and individualized authentication remain incomplete; it is not a finished multi-user product.
+The personal V1 is in integration stabilization and not released; development has resumed on selected foundations, including location matching and coordinate extraction. Recommendation quality and individualized authentication remain incomplete; it is not a finished multi-user product.
 
 ## Technologies and approach
 
@@ -35,3 +35,9 @@ Make.com, Telegram, weather and calendar integrations, AI reasoning.
 Refine context preparation, authentication and recommendation quality if the project progresses toward a product.
 
 [Back to all creations](../../README.md)
+
+## Engineering update — 25 December 2026
+
+Personal V1 integration stabilization; not released as a production service. Calendar, Open-Meteo and Telegram integration, structured LLM stages, persistent profiles and geography-aware routing have scoped evidence. Google Places provider integration and multi-location acceptance remain open. Per-user OAuth and hybrid coded provider/validation services are future work.
+
+[Read the full technical portfolio, including business relevance and future architecture](../../ENGINEERING.md).
