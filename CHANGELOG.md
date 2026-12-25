@@ -1,5 +1,12 @@
 # Showcase updates
 
+## 2026-12-25 · Technical portfolio expansion
+
+- Added engineering overview, business applications, implementation boundaries and future hybrid architectures for all eleven project stories.
+- Refreshed DeutschMeister, AgentGenesis, DressPilot, Last Orbit and automation evidence from project-agent records.
+- Foregrounded the live portfolio website and linked the separate AI Art gallery foundation.
+- Independent AI Art source archive access and full visual curation remain outstanding.
+
 ## 2026-12-15 · Recruiter-facing exhibition
 
 - Introduced a unified editorial visual identity: custom hero and eleven individual project covers.
