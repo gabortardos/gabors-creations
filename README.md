@@ -6,7 +6,7 @@
 
 I turn business problems and creative ideas into practical digital experiences with AI. My background spans 15+ years of international business development, customer experience, entrepreneurship and operations. Since 2023, I've been building with AI: from working customer-support automations to a German learning platform, multi-agent experiments and an original space-themed game.
 
-I'm not a programmer. My strength is understanding how companies and workflows operate from the inside, finding new commercial and operational opportunities, and designing better ways of working. I combine business experience, process analysis, AI-assisted prototyping and change leadership to turn ideas into testable solutions. For production-grade implementation I work with professional IT, engineering, security and compliance specialists.
+I'm not a programmer. My strength is understanding how companies and workflows operate from the inside, finding new commercial and operational opportunities, and designing better ways of working. I combine business experience, process analysis, AI-assisted prototyping and change leadership to turn ideas into testable solutions. For production-grade implementation I would partner with professional IT, engineering, security and compliance specialists.
 
 [Explore my interactive portfolio](https://gabortardos.github.io/) · [Recruiter & collaborator guide](RECRUITER-GUIDE.md) · [GitHub profile](https://github.com/gabortardos)
 
