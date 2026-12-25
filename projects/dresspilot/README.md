@@ -2,7 +2,7 @@
 
 ![DressPilot editorial project cover](../../assets/covers/dresspilot.svg)
 
-**Status:** pre-release experiment, in development · editorial checkpoint 15 December 2026
+**Status:** personal V1 integration stabilization · editorial checkpoint 25 December 2026
 
 A wardrobe companion experiment combining weather, calendar context, user profiles and AI-generated clothing suggestions.
 
