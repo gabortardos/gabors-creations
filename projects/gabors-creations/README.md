@@ -45,3 +45,9 @@ Complete the project stories, creative collections and visitor experience withou
 [Open the published project destination](https://gabortardos.github.io/)
 
 [Back to all creations](../../README.md)
+
+## Engineering update — 25 December 2026
+
+React/TypeScript/Three.js cinematic navigation, static publishing and structured editorial catalogue. Public website: https://gabortardos.github.io/. Content changes remain subject to joint review and owner approval.
+
+[Read the full technical portfolio](../../ENGINEERING.md).
