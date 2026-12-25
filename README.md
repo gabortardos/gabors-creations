@@ -10,6 +10,16 @@ I'm not a traditional software engineer. My strength is connecting real-world ne
 
 [Explore my interactive portfolio](https://gabortardos.github.io/) · [Recruiter & collaborator guide](RECRUITER-GUIDE.md) · [GitHub profile](https://github.com/gabortardos)
 
+## Explore the live portfolio
+
+**[Launch Gábor's interactive portfolio website →](https://gabortardos.github.io/)**
+
+Explore the projects through a cinematic solar-system interface, or read the engineering stories here on GitHub.
+
+## Engineering behind the experiences
+
+The visible result may be a joke, a wardrobe recommendation or a card game. Behind it are real integration, state-management, software architecture and verification challenges. [Explore the technical portfolio](ENGINEERING.md) for implemented technologies, development tooling, transferable business applications and proposed hybrid V2 designs.
+
 ## At a glance
 
 | **15+ years** | **11 project stories** | **Since 2023** |
@@ -30,7 +40,7 @@ Start with the projects that best show the range of my work, from practical busi
 
 A German learning product built around spaced repetition, adaptive practice and AI tutoring.
 
-**6,979 words · 80 grammar topics · 83 lessons** at the V2.92.0 source checkpoint.
+**Phrase mining · adaptive learning · AI tutoring** at the V2.95.0 source checkpoint.
 
 [Project story](projects/deutschmeister/README.md) · [Open app](https://deutschmeister.gaborscreation.space/)
 
@@ -58,7 +68,7 @@ A knowledge-grounded email support workflow inspired by frontline customer-servi
 
 An experimental platform for AI agent collaboration, dynamic delegation and independently verified mission outcomes.
 
-**Offline runtime and bounded live cooperation** demonstrated; V1 not accepted.
+**8/10 V1 milestone gates accepted** in documented scopes; full V1 release not accepted.
 
 [Project story](projects/agentgenesis/README.md)
 
