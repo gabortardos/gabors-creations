@@ -6,7 +6,7 @@
 
 I turn business problems and creative ideas into practical digital experiences with AI. My background spans 15+ years of international business development, customer experience, entrepreneurship and operations. Since 2023, I've been building with AI: from working customer-support automations to a German learning platform, multi-agent experiments and an original space-themed game.
 
-I'm not a traditional software engineer. My strength is connecting real-world needs with technical possibilities: product thinking, system design, AI orchestration, structured evaluation and getting ideas into a testable form.
+I'm not a programmer. My strength is understanding how companies and workflows operate from the inside, finding new commercial and operational opportunities, and designing better ways of working. I combine business experience, process analysis, AI-assisted prototyping and change leadership to turn ideas into testable solutions. For production-grade implementation I work with professional IT, engineering, security and compliance specialists.
 
 [Explore my interactive portfolio](https://gabortardos.github.io/) · [Recruiter & collaborator guide](RECRUITER-GUIDE.md) · [GitHub profile](https://github.com/gabortardos)
 
@@ -53,7 +53,7 @@ A German learning product built around spaced repetition, adaptive practice and 
 
 A knowledge-grounded email support workflow inspired by frontline customer-service experience.
 
-**102 documented knowledge scenarios** · AI assistance and human escalation.
+**102 documented knowledge scenarios** · AI-assisted service redesign, workload reduction potential and human escalation.
 
 [Project story](projects/ev-support-automation/README.md)
 
@@ -87,18 +87,60 @@ An original competitive space card game spanning product design, visual producti
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+[![Solar System Explorer project cover](assets/covers/solar-system-explorer.svg)](projects/solar-system-explorer/README.md)
+
+**Solar System Explorer** · Live application
+
+An interactive 3D solar system with free flight, cinematic travel, educational content and narrated guided tours.
+
+**6 curated tours · 33 stops** · Interactive visualization and resource-aware web architecture.
+
+[Project story](projects/solar-system-explorer/README.md) · [Explore the solar system](https://solar-system-explorer-gabor.gabortardos.chatgpt.site/)
+
+</td>
+<td width="50%" valign="top">
+
+[![DressPilot project cover](assets/covers/dresspilot.svg)](projects/dresspilot/README.md)
+
+**DressPilot** · Personal V1 experiment
+
+A context-aware wardrobe assistant combining calendar, weather, geolocation, persistent profiles and AI orchestration.
+
+**V2 vision:** a personal assistant with individual Google authorization, digital wardrobes, trip preparation and proactive alerts.
+
+[Project story & V2 vision](projects/dresspilot/README.md)
+
+</td>
+</tr>
 </table>
 
 ## What I bring to a team
 
+**Understanding a business from the inside and making it work better.** Throughout my career, my strength has been recognizing opportunities that are easy to miss in day-to-day operations: inefficient workflows, underserved markets, new customer segments and ways to tailor services or operating models to actual needs. I enjoy examining how the pieces of a business fit together and redesigning them, whether that means improving one task, restructuring an entire process or developing a new service.
+
+AI brings that ambition much closer to practical execution. I can analyze existing workflows, identify high-impact automation opportunities, design systems and prototypes, and lead changes intended to improve efficiency, reduce avoidable costs and create capacity for growth. I would measure those results rather than promise savings before validation.
+
 | Capability | Examples from my work |
 |---|---|
-| **Applied AI & business automation** | Customer-support workflows, contextual assistants, intent recognition, knowledge-grounded responses and human escalation. |
-| **AI agents & orchestration** | Multi-agent architectures, workflow coordination, model selection, durable context, bounded execution and review gates. |
-| **Product & project leadership** | Turning problems into requirements, prioritizing scope, guiding development, testing and coordinating release decisions. |
-| **Evaluation & quality** | Professional LLM response evaluation experience, repeatable test cases, documented evidence, and careful distinction between prototypes and release readiness. |
+| **Business transformation & process redesign** | Understand operations from the inside; identify bottlenecks, new prospects and market gaps; tailor services and working models; map workflows and prioritize changes against business value. |
+| **Applied AI & business automation** | Design event-driven workflows, data and API integrations, contextual assistants, multi-stage content operations, knowledge-grounded service systems, adaptive learning, persistent state and administrative/reporting automation. Translate patterns across customer service, onboarding, logistics, personal productivity, sales and digital products. |
+| **AI agents & intelligent orchestration** | Multi-model and multi-agent architectures, workflow coordination, model selection, durable context, structured outputs, scoped tool access, independent evaluation and human approval gates. |
+| **Commercial strategy & opportunity development** | Market analysis, customer segmentation, product/service positioning, prospect identification, account development and sales strategy; explore AI-enabled market-to-sale systems. |
+| **Product, project & change leadership** | Convert operational needs into requirements, plan and prioritize transformation, coordinate specialists, prototype and test solutions, manage acceptance and rollout decisions. |
+| **Evaluation & quality** | Professional LLM response evaluation, repeatable tests, evidence-led decisions, reliability and clear distinction between prototypes and release readiness. |
+| **International business & operations** | International sales and business development, experience at BMBY, entrepreneurship, international real estate investment and management (particularly short-term rentals), tourism, customer service, onboarding, SME sales, account relationships and international logistics. |
 | **Creative technology** | Interactive 3D experiences, education, original game design, generative art and AI-assisted content. |
-| **International business & operations** | Customer relationships, commercial development, team leadership and operational problem solving across markets. |
+
+**My role in a professional implementation:** I am a business-oriented systems designer, AI-assisted prototyper and transformation lead, not a software engineer. I excel at identifying opportunities, defining requirements, planning and managing change, and evaluating whether a solution serves the business. Production-grade software, secure integrations, maintainability, accessibility, legal and regulatory compliance require collaboration with qualified engineering, IT, security, legal/compliance and domain professionals. I see that partnership as essential, not optional.
+
+## Future vision — autonomous sales & market development
+
+A planned end-to-end commercial intelligence and execution system: assess market segments and competitors, compare products and services, identify gaps and recommend development, discover and categorize prospects, build a customer database, design acquisition and communication strategies, manage authorized outreach and appointments, and support standard sales completion within approved commercial rules.
+
+The ambition is to join market intelligence, product development, sales operations and continuous improvement in one controlled workflow. This is a concept, not a deployed system. [Explore the development vision](visions/autonomous-sales.md).
 
 ## Full project atlas
 
